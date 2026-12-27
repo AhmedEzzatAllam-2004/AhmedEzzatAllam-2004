@@ -83,28 +83,84 @@
 ## 🖥️ Profile.MAP System
 
 <div align="center">
-<table>
-<tr>
-<td align="center" width="40%">
-<h3>Visual.MAP</h3>
-<a href="https://github.com/ahmedezzatallam-2004"><img src="https://github.com/ahmedezzatallam-2004.png?size=460" width="260" alt="Ahmed Ezzat profile picture" /></a>
-<p><sub>Ahmed Ezzat Allam</sub></p>
-</td>
-<td width="60%">
-<h3 align="center">System.INFO</h3>
-<table>
-<tr><td><b>Subject</b></td><td>Ahmed Ezzat Allam</td></tr>
-<tr><td><b>Handle</b></td><td>@ahmedezzatallam-2004</td></tr>
-<tr><td><b>Role</b></td><td>Data Science &amp; AI Student @ Zewail City</td></tr>
-<tr><td><b>Status</b></td><td>Always coding • learning • shipping 🚀</td></tr>
-<tr><td><b>Languages</b></td><td>Python, C++, C#, TS, JS, Flask, ASP.NET</td></tr>
-<tr><td><b>Stars</b></td><td><img src="https://img.shields.io/github/stars/ahmedezzatallam-2004?style=flat-square&color=2eca7f" alt="Total stars" /></td></tr>
-<tr><td><b>Followers</b></td><td><img src="https://img.shields.io/github/followers/ahmedezzatallam-2004?style=flat-square&color=2eca7f" alt="Followers" /></td></tr>
-<tr><td><b>Contact</b></td><td><a href="https://github.com/ahmedezzatallam-2004">github.com/ahmedezzatallam-2004</a></td></tr>
-</table>
-</td>
-</tr>
-</table>
+  <table width="100%" style="border-collapse: collapse; border: 2px solid #2eca7f; box-shadow: 0 0 10px #2eca7f; background-color: #1a1a1a;">
+    <tr>
+      <td width="50%" valign="top" style="padding: 10px;">
+        <h3 style="color: #2eca7f; margin-top: 0;">Visual.MAP</h3>
+        <pre style="color: #2eca7f; font-family: monospace; font-size: 10px; border: none; background: none;">
+          .:-=+++++++++=-:.
+.-++===-----===++-.
+.++=-.           . -+=.
+.+=.                . +=.
+.+=.                  . +=.
++=.    .--=+++=-.    . +=.
++=.  .++=-.   .-+=.  . +=.
++=. +=.           .+=.  +=.
++=. +=.     .=++=-. +=.  +=.
++=. +=.    .+=.   +=.+=.  +=.
++=. +=.    +=.     += +=.  +=.
++=. +=.    +=.     += +=.  +=.
++=. +=.    .+=.   +=.+=.  +=.
++=. +=.     .=++=-. +=.  +=.
++=. +=.           .+=.  +=.
++=.  .++=-.   .-+=.  . +=.
++=.    .--=+++=-.    . +=.
+.+=.                  . +=.
+ .+=.                . +=.
+  .++=-.           . -+=.
+    .-++===-----===++-.
+      .:-=+++++++++=-:.
+        </pre>
+        <p style="color: #2eca7f; text-align: center; margin: 5px 0 0;">Profile Map Radar</p>
+      </td>
+      <td width="50%" valign="top" style="padding: 10px;">
+        <h3 style="color: #2eca7f; margin-top: 0; text-align: right;">System.INFO</h3>
+        <table width="100%" style="color: #2eca7f; border-collapse: collapse;">
+          <tr><td>Subject</td><td style="text-align: right;">Ahmed Ezzat Allam</td></tr>
+          <tr><td>Handle</td><td style="text-align: right;">@ahmedezzatallam-2004</td></tr>
+          <tr><td>Role</td><td style="text-align: right;">Data Science & AI Student @ Zewail City</td></tr>
+          <tr><td>Status</td><td style="text-align: right;">Always coding • learning • shipping 🚀</td></tr>
+          <tr><td>Languages</td><td style="text-align: right;">Python, C++, C#, TS, JS, Flask, ASP.NET</td></tr>
+          <tr><td>Repositories</td><td style="text-align: right;">?</td></tr>
+          <tr><td>Contributions</td><td style="text-align: right;">?</td></tr>
+          <tr><td>Stars</td><td style="text-align: right;">?</td></tr>
+          <tr><td>Followers</td><td style="text-align: right;">?</td></tr>
+          <tr><td>Active Repos</td><td style="text-align: right;">?</td></tr>
+          <tr><td>Contact</td><td style="text-align: right;">github.com/ahmedezzatallam-2004</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+  <br />
+
+  <table width="100%" style="border-collapse: collapse; border: 2px solid #2eca7f; box-shadow: 0 0 10px #2eca7f; background-color: #1a1a1a;">
+    <tr>
+      <td style="padding: 10px; display: flex; align-items: center; justify-content: space-between;">
+        <div style="display: flex; align-items: center;">
+          <a href="https://github.com/ahmedezzatallam-2004">
+            <img src="https://github.com/ahmedezzatallam-2004.png" width="60" style="border-radius: 50%; border: 2px solid #2eca7f; box-shadow: 0 0 5px #2eca7f;" alt="Ahmed Ezzat Avatar" />
+          </a>
+          <div style="margin-left: 10px;">
+            <h3 style="color: #2eca7f; margin: 0;">Ahmed Ezzat Allam</h3>
+            <p style="color: #2eca7f; margin: 5px 0 0; font-size: 12px;">Exploring AI and full-stack development on GitHub.</p>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center;">
+          <div style="margin-right: 15px;">
+            <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" style="margin-right: 5px; border: 1px solid #2eca7f; box-shadow: 0 0 2px #2eca7f;"/>
+            <img src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" style="margin-right: 5px; border: 1px solid #2eca7f; box-shadow: 0 0 2px #2eca7f;"/>
+            <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" style="border: 1px solid #2eca7f; box-shadow: 0 0 2px #2eca7f;"/>
+          </div>
+          <div style="text-align: right;">
+            <h1 style="color: #2eca7f; margin: 0; font-size: 24px; text-shadow: 0 0 5px #2eca7f;">?K</h1>
+            <p style="color: #2eca7f; margin: 0; font-size: 10px; text-transform: uppercase;">Total Stars</p>
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+  <br />
 </div>
 
 <br/>
