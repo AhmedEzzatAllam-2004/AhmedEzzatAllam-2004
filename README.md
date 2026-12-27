@@ -116,26 +116,12 @@ Flask ASP.NET Firebase Supabase Selenium
 
 <table width="100%" style="border-collapse: collapse; border: 2px solid #2eca7f; box-shadow: 0 0 10px #2eca7f; background-color: #1a1a1a;">
 <tr>
-<td width="50%" valign="middle" style="padding: 10px;">
+<td width="50%" valign="middle" style="padding: 10px; text-align: center;">
 <h3 style="color: #2eca7f; margin-top: 0;">Visual.MAP</h3>
-<pre style="color: #2eca7f; font-family: monospace; font-size: 10px; border: none; background: none; padding: 0; margin: 0; text-align: center;"> +++++++++++++
-++++ ++++
-++++ ` ++++
-++ ::::::::: ++
-++ :::: ` :::: ===++
-++ ::: *==== ++
-++ :: --------==== ::....++
-+ : -- ==- :. +
-+ . : . - - . : . +
-+ : -- -- : +
-++ :: * --------- :: ++
-++ ::: ::: ++
-++ :::: ` :::: ++
-++ ::::::::: ++
-++++ ` ++++
-++++ ++++
-++++++++++++</pre>
-<p style="color: #6fdca0; text-align: center; margin: 5px 0 0;">Profile Map Radar</p>
+<a href="https://github.com/ahmedezzatallam-2004">
+<img src="https://github.com/ahmedezzatallam-2004.png?size=240" width="170" style="border-radius: 50%; border: 3px solid #2eca7f; box-shadow: 0 0 18px #2eca7f;" alt="Ahmed Ezzat profile photo" />
+</a>
+<p style="color: #6fdca0; text-align: center; margin: 8px 0 0;">Profile.SCAN · complete</p>
 </td>
 <td width="50%" valign="top" style="padding: 10px;">
 <h3 style="color: #2eca7f; margin-top: 0; text-align: right;">System.INFO</h3>
